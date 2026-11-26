@@ -48,6 +48,11 @@ details[open] summary{border-bottom:1px solid var(--line)}
 .f label{display:block;font-size:13.5px;color:var(--mute);margin-bottom:5px}
 .f input[type=text],.f input[type=date],.f input[type=datetime-local],.f input[type=number],.f textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.25);outline:none;line-height:1.6}
 .f textarea{resize:vertical;min-height:70px}
+.fr{display:flex;gap:8px;align-items:flex-start}
+.fr>input,.fr>textarea{flex:1;min-width:0}
+.fr>.eye-i{flex:none;margin-top:4px;opacity:.6}
+.f-off .fr>input,.f-off .fr>textarea{opacity:.4;text-decoration:line-through}
+.f label em{font-style:normal;color:#ffcf8a;font-size:12.5px;margin-left:4px}
 .f input:focus,.f textarea:focus{border-color:var(--gold)}
 input[type=date]::-webkit-calendar-picker-indicator,input[type=datetime-local]::-webkit-calendar-picker-indicator{filter:invert(1)}
 .chk{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-size:14.5px;line-height:1.5}
